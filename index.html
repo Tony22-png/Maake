@@ -1,0 +1,198 @@
+Index
+ · HTML
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mavuno | Fresh food from Kenyan farms</title>
+<meta name="claude:search" content="A demo online farmers market for Kenya with a clean design. Browse food, fill a basket, choose delivery or pickup, and open separate About, Sell and Deliver pages.">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/fontawesome.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/solid.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/brands.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="bar3">
+  <nav><a href="#market">Market</a><a href="#season">In season</a><a href="#about">About</a></nav>
+  <a class="logo" href="#home">Maake</a>
+  <nav class="right"><a href="#sell">Sell</a><a href="#deliver">Deliver</a>
+    <a href="#search" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+    <a href="#signup" aria-label="Sign up"><i class="fa-solid fa-user"></i></a>
+    <a href="#mybasket" aria-label="Basket"><i class="fa-solid fa-bag-shopping"></i></a></nav>
+</div></header>
+<a class="marquee" href="#signup"><span>Maake Rewards · Earn points as you shop →</span></a>
+ 
+<main class="wrap">
+<!-- HOME PAGE -->
+<div class="page" id="home">
+  <div class="photo hero" style="background-image:linear-gradient(rgba(0,0,0,.1),rgba(0,0,0,.7)),url(images/vegetables.jpg)">
+    <h1>Fresh food that brings farmers and families together.</h1>
+    <p>Pamoja tunakua.</p><a class="btn" href="#market">Shop the market</a>
+  </div>
+  <div class="ask"><h2>Why should food pass through so many hands before it reaches yours?</h2><img src="images/basket.jpg" alt="Woven kiondo basket"></div>
+  <div class="photo" style="background-image:linear-gradient(rgba(0,0,0,.1),rgba(0,0,0,.65)),url(images/mangoes.jpg)"><h2>This season is sweet.</h2><p>January and February are mango time.</p></div>
+  <div class="compare">
+    <div><h2>Seeing is believing.</h2><h3>Through middlemen</h3><p>Farmer → broker → wholesaler → retailer → you</p></div>
+    <div class="yellow"><h3>Through Maake</h3><p>Farmer → Maake → you</p></div>
+  </div>
+  <section><h2 class="big">Good food starts with healthy soil.</h2>
+  <p class="lead">Organic farming avoids synthetic pesticides and fertilisers. Farmers feed the soil with compost and manure and rotate their crops.</p>
+  <div class="grid">
+    <div class="soft"><h3>Grown with care</h3><p>We want to bring you food raised in a way that looks after the land and the people who farm it.</p></div>
+    <div class="soft"><h3>Checked, then labelled</h3><p>A farm’s food is called organic on Maake only after we have verified it.</p></div>
+    <div class="soft"><h3>Know your farmer</h3><p>We aim to show you which farm and county your food comes from.</p></div>
+  </div></section>
+  <section><h2 class="big">Food you love, from our farmers.</h2>
+  <p><input id="address" placeholder="Enter your delivery address" aria-label="Delivery address" style="width:min(100%,360px)"></p>
+  <div class="grid">
+    <a class="tile" href="#fresh" style="background-image:linear-gradient(transparent 45%,rgba(0,0,0,.6)),url(images/tomatoes.jpg)">Fresh this week</a>
+    <a class="tile" href="#season" style="background-image:linear-gradient(transparent 45%,rgba(0,0,0,.6)),url(images/mangoes.jpg)">In season</a>
+    <a class="tile" href="#market" style="background-image:linear-gradient(transparent 45%,rgba(0,0,0,.6)),url(images/market.jpg)">Whole market</a>
+  </div></section>
+  <div class="photo" style="background-image:linear-gradient(rgba(0,0,0,.1),rgba(0,0,0,.65)),url(images/market-hall.jpg)"><h2>Straight from the people who grow it.</h2><p>Every order supports a Kenyan farmer or fisher.</p></div>
+  <div class="near"><div class="dots"><i></i><i></i><i></i><i></i><i></i></div><h2><mark>Find Maake</mark> near you.</h2><p>Stations in Nairobi, Mombasa and Kisumu.</p><a class="btn" href="#market">Order now</a><div class="dots"><i></i><i></i><i></i><i></i><i></i></div></div>
+  <div class="split"><img src="images/market.jpg" alt="Traders and shoppers at a vegetable market"><div>Maake gives farmers a fair price and gives your family fresh food.</div></div>
+  <section><h2 class="big">Step inside the world of Maake.</h2><div class="grid">
+    <a class="story" href="#sell"><img src="images/greens.jpg" alt="Fresh vegetables"><br>Sell with us →</a>
+    <a class="story" href="#deliver"><img src="images/chicken-alive.jpg" alt="Kienyeji chickens"><br>Deliver with us →</a>
+    <a class="story" href="#about"><img src="images/eggs.jpg" alt="Trays of eggs"><br>Our story →</a>
+  </div></section>
+  <div class="soft" id="cart">
+    <img src="images/basket.jpg" alt="Woven kiondo basket" width="90" style="border-radius:12px">
+    <h2>Your basket</h2>
+    <p id="basket">Nothing here yet.</p>
+    <select id="how" aria-label="Delivery or pickup">
+      <option value="delivery">Home delivery</option><option>Pickup, Nairobi</option><option>Pickup, Mombasa</option><option>Pickup, Kisumu</option>
+    </select>
+    <button id="order">Place order</button>
+    <p id="message" role="status"></p>
+  </div>
+</div>
+ 
+<div class="page" id="fresh"><section>
+  <a class="btn" href="#home">← Back to market</a>
+  <h1>Fresh this week</h1>
+  <div class="grid" id="products"></div>
+</section></div>
+ 
+<div class="page" id="season"><section>
+  <a class="btn" href="#home">← Back to market</a>
+  <h1>In season</h1>
+  <p class="lead">January and February are mango time.</p>
+  <div class="grid" id="seasonal"></div>
+</section></div>
+ 
+<div class="page" id="market"><section>
+  <a class="btn" href="#home">← Back to market</a>
+  <h1>Whole market</h1>
+  <div id="filters" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px"></div>
+  <div class="grid" id="all"></div>
+</section></div>
+ 
+<div class="page" id="signup"><section>
+  <a class="btn" href="#home">← Back to market</a>
+  <h1>Sign up</h1>
+  <p class="lead">Join Maake Rewards and earn points as you shop.</p>
+  <form><input placeholder="Full name" aria-label="Full name" required><input type="tel" placeholder="Phone number" aria-label="Phone number" required><button>Join rewards</button></form>
+</section></div>
+ 
+<div class="page" id="search"><section>
+  <a class="btn" href="#home">← Back to market</a>
+  <h1>Search</h1>
+  <input id="q" type="search" placeholder="Try mango or eggs" aria-label="Search products">
+  <div class="grid" id="results" style="margin-top:20px"></div>
+</section></div>
+ 
+<div class="page" id="mybasket"><section>
+  <a class="btn" href="#home">← Back to market</a>
+</section></div>
+ 
+<div class="page" id="about"><section>
+  <a class="btn" href="#home">← Back to market</a>
+  <h1>About Maake</h1>
+  <img class="wide" src="images/market-hall.jpg" alt="A busy produce market">
+  <p class="lead">Maake means “market”. This is a platform connecting farmers who sell organic goods directly to the Kenyan market, so people get them at fair prices while we support each other.</p>
+</section></div>
+ 
+<div class="page" id="sell"><section>
+  <a class="btn" href="#home">← Back to market</a>
+  <h1>Sell with us</h1>
+  <p class="lead">Tell us about your farm or catch.</p>
+  <form><input placeholder="Full name" aria-label="Full name" required><input type="tel" placeholder="Phone number" aria-label="Phone number" required><input placeholder="County" aria-label="County" required><input placeholder="What do you sell?" aria-label="What you sell" required><button>Send application</button></form>
+</section></div>
+ 
+<div class="page" id="deliver"><section>
+  <a class="btn" href="#home">← Back to market</a>
+  <h1>Deliver with us</h1>
+  <p class="lead">Tell us where you ride and how to reach you.</p>
+  <form><input placeholder="Full name" aria-label="Full name" required><input type="tel" placeholder="Phone number" aria-label="Phone number" required><input placeholder="Town or area" aria-label="Town or area" required><select aria-label="Transport"><option>Motorbike</option><option>Bicycle</option><option>Car or van</option></select><button>Send application</button></form>
+</section></div>
+</main>
+ 
+<footer><div class="wrap grid" style="padding-top:40px;padding-bottom:20px">
+  <div><h2>Karibu sokoni.</h2><p>Get news on what’s fresh.</p><form><input type="email" placeholder="Your email" aria-label="Your email" required><button>Subscribe</button></form></div>
+  <nav style="flex-direction:column;gap:6px;font-size:1.2rem"><a href="#market">Whole market</a><a href="#season">In season</a><a href="#sell">Sell with us</a><a href="#deliver">Deliver with us</a><a href="#about">About us</a></nav>
+</div><div class="wrap bar">
+  <span>© 2026 Maake, Kenya</span>
+  <div class="social">
+    <a href="#home" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+    <a href="#home" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#home" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+    <a href="#home" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+  </div>
+</div></footer>
+ 
+<script>
+// PRODUCTS by category: "name:price in KSh"
+const stock={
+  "Vegetables":"Tomatoes, 1 kg:120|Red onions, 1 kg:140|Sukuma wiki (kale), bunch:30|Spinach, bunch:30|Cabbage, each:70|Carrots, 1 kg:100|Potatoes, 2 kg:200|Green pepper, 500 g:90|Managu, bunch:40|Terere, bunch:40|Dhania, bunch:20",
+  "Fruits":"Mangoes, 1 kg:150|Coconut, each:80|Bananas, bunch:120|Pineapple, each:150|Avocados, 4 pieces:100|Pawpaw, each:100|Watermelon, each:250|Passion fruit, 1 kg:200|Oranges, 1 kg:180",
+  "Eggs":"Eggs, tray of 30:450|Kienyeji eggs, tray of 30:600",
+  "Kienyeji chicken":"Kienyeji chicken, alive:900|Kienyeji chicken, slaughtered and packaged:1000",
+  "Fish":"Tilapia from Kisumu:450|Omena, 500 g:250|Fresh fish from Mombasa:700",
+  "Spices":"Pilau masala, 100 g:150|Cardamom, 50 g:200|Cinnamon sticks, 100 g:180|Fresh ginger, 500 g:160|Garlic, 250 g:120|Cloves, 50 g:150"
+};
+const products=Object.entries(stock).flatMap(([cat,list])=>list.split("|").map(x=>{const [name,price]=x.split(":");return {cat,name,price:+price}}));
+const $=id=>document.getElementById(id), basket={};
+const photo={"Tomatoes":"tomatoes","Mangoes":"mangoes","Eggs":"eggs","Kienyeji eggs":"eggs","Kienyeji chicken, alive":"chicken-alive","Kienyeji chicken, slaughtered":"chicken-packed","Tilapia":"tilapia","Omena":"omena"};
+const pic=p=>{const k=Object.keys(photo).find(n=>p.name.startsWith(n));return k?`<img src="images/${photo[k]}.jpg" alt="${p.name}">`:""};
+const catPic={"Vegetables":"vegetables","Fruits":"mangoes","Eggs":"eggs","Kienyeji chicken":"chicken-alive","Fish":"tilapia"};
+const card=p=>`<div class="item">${pic(p)}<div><strong>${p.name}</strong><br>KSh ${p.price}</div><button data-i="${products.indexOf(p)}">Add</button></div>`;
+const fill=(id,list)=>$(id).innerHTML=list.map(card).join("");
+const pick=(...names)=>products.filter(p=>names.some(n=>p.name.startsWith(n)));
+fill("products",pick("Tomatoes","Sukuma","Eggs","Kienyeji","Tilapia","Coconut"));
+fill("seasonal",pick("Mangoes"));
+function show(cat){
+  $("filters").innerHTML=Object.keys(stock).map(c=>`<button class="cat" data-cat="${c}" aria-pressed="${c===cat}" style="${catPic[c]?`background-image:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.6)),url(images/${catPic[c]}.jpg)`:"background:#6b1428"}">${c}</button>`).join("");
+  fill("all",products.filter(p=>p.cat===cat));
+}
+show("Vegetables");
+$("q").oninput=()=>{const q=$("q").value.trim().toLowerCase();fill("results",q?products.filter(p=>p.name.toLowerCase().includes(q)):[])};
+document.onclick=e=>{
+  const {cat,i}=e.target.dataset;
+  if(cat) show(cat);
+  if(i===undefined) return;
+  basket[i]=(basket[i]||0)+1;
+  let total=0;
+  $("basket").textContent=Object.entries(basket).map(([k,n])=>{total+=products[k].price*n;return `${n} × ${products[k].name}`}).join(", ")+`. Total: KSh ${total}. Points to earn: ${Math.floor(total/100)}`;
+  $("message").textContent="";
+};
+$("order").onclick=()=>{
+  $("message").textContent=!Object.keys(basket).length?"Add something to your basket first.":
+    $("how").value==="delivery"&&!$("address").value.trim()?"Enter your delivery address above.":"Demo only: no order was sent.";
+};
+document.querySelectorAll("form").forEach(f=>f.onsubmit=e=>{e.preventDefault();f.querySelector("button").textContent="Demo only: nothing was sent"});
+// PAGES: the part after # decides which page shows
+function route(){
+  const id=location.hash.slice(1), page=["fresh","season","market","signup","search","mybasket","about","sell","deliver"].includes(id)?id:"home";
+  if(["home","fresh","season","market","search","mybasket"].includes(page)) $(page).appendChild($("cart"));
+  document.querySelectorAll(".page").forEach(p=>p.classList.toggle("on",p.id===page));
+  scrollTo(0,0);
+}
+addEventListener("hashchange",route); route();
+</script>
+</body>
+</html>
+ 

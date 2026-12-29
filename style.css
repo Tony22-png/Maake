@@ -1,0 +1,82 @@
+
+/* 1. COLORS */
+:root{--bg:#f7f1e8;--soft:#ede2d1;--text:#2a0a12;--muted:#6f5a57;--main:#4a1020;--on:#fff;--line:#ddcbb0;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17090d;--soft:#2a1218;--text:#f5ecdf;--muted:#cbb9b0;--main:#d4af6a;--on:#2a0a12;--line:#4a2630;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17090d;--soft:#2a1218;--text:#f5ecdf;--muted:#cbb9b0;--main:#d4af6a;--on:#2a0a12;--line:#4a2630;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Figtree,system-ui,sans-serif}
+.wrap{max-width:1000px;margin:auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}
+header .wrap,.bar{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px}
+a{color:inherit;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:20px;font-weight:600}
+.logo{font-size:1.4rem;font-weight:800;color:var(--main)}
+h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.1;letter-spacing:-.02em;margin:0 0 16px}
+section{padding:48px 0}
+.lead{color:var(--muted);font-size:1.15rem;max-width:34em}
+.soft{background:var(--soft);border-radius:16px;padding:32px;margin:24px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.item{background:#6b1428;color:#fff;border-radius:16px;padding:24px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.item:nth-child(5n+2){background:#d4af6a;color:#2a1420}
+.item:nth-child(5n+3){background:#1f3d36}
+.item:nth-child(5n+4){background:#3b1c3f}
+.item:nth-child(5n){background:#9c4a2f}
+.item button{background:#fff;border-color:#fff;color:#2a1420}
+.hero{background:#3b1c3f;color:#fff;border-radius:20px;padding:48px 28px;margin:24px 0}
+.hero h1{color:#d4af6a}
+.hero .lead{color:#fff}
+input,select,button,.btn{font:inherit;padding:12px 18px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text)}
+button,.btn{background:var(--main);color:var(--on);border-color:var(--main);font-weight:600;cursor:pointer;display:inline-block}
+form{display:grid;gap:12px;max-width:420px}
+.tile{display:flex;align-items:flex-end;min-height:300px;padding:24px;border-radius:20px;color:#fff;font-size:3rem;line-height:1.05;text-shadow:3px 3px 0 #2a1420;background-size:cover;background-position:center}
+h1,h2,h3,.logo,.tile{font-family:Figtree,system-ui,sans-serif;font-weight:800;letter-spacing:.01em}
+.logo{font-size:2rem}
+button[aria-pressed="false"]{background:var(--bg);color:var(--text)}
+.item{flex-wrap:wrap;align-content:flex-start}
+.item img{width:100%;height:170px;object-fit:cover;border-radius:10px}
+.wide{width:100%;max-height:420px;object-fit:cover;border-radius:20px}
+button.cat{flex:1 1 140px;min-height:100px;color:#fff;background-size:cover;background-position:center;border:4px solid transparent}
+button.cat[aria-pressed="true"]{border-color:#d4af6a}
+.marquee{display:block;overflow:hidden;white-space:nowrap;background:#0b2f57;color:#fff;padding:10px 0;font-weight:600}
+.marquee span{display:block;text-align:center;white-space:normal;padding:0 12px}
+.marquee:hover span{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.marquee{white-space:normal;text-align:center}.marquee span{animation:none;padding:0 12px}}
+.page{display:none}.page.on{display:block}
+footer{border-top:1px solid var(--line);margin-top:40px}
+.social{display:flex;gap:20px;font-size:1.3rem;color:var(--main)}
+.hero{background:linear-gradient(rgba(0,0,0,.15),rgba(0,0,0,.7)),url(images/market-hall.jpg) center/cover;min-height:440px;display:flex;flex-direction:column;justify-content:flex-end}
+.hero h1{color:#fff;font-size:clamp(2.6rem,8vw,5rem)}
+.marquee{background:#d4af6a;color:#2a0a12}
+.tile{text-shadow:none}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin:40px 0;border-radius:20px;overflow:hidden}
+.split img{width:100%;height:100%;min-height:280px;object-fit:cover}
+.split div{background:#4a1020;color:#d4af6a;padding:36px;font-size:1.9rem;line-height:1.2;font-weight:800;align-content:end}
+.story img{width:100%;height:220px;object-fit:cover;border-radius:14px}
+.story{font-weight:800;font-size:1.3rem}
+footer{background:#4a1020;color:#f7f1e8;border:0}
+footer .social{color:#d4af6a}
+footer h2{font-size:2.4rem;margin:0}
+footer form input{background:#fff;color:#2a0a12}
+footer button{background:#d4af6a;border-color:#d4af6a;color:#2a0a12}
+header{border:0;padding:12px 16px}
+.bar3{max-width:1200px;margin:auto;display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 20px}
+.bar3 .logo{font-size:2.2rem;text-align:center}
+.bar3 .right{justify-content:flex-end}
+@media(max-width:760px){.bar3{grid-template-columns:1fr;justify-items:center}.bar3 .logo{order:-1}.bar3 nav{justify-content:center}}
+.wrap{max-width:1200px}
+.photo{min-height:420px;background-size:cover;background-position:center;border-radius:20px;color:#fff;padding:32px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start}
+.photo h2,.photo h1{color:#fff;font-size:clamp(2.2rem,6vw,4rem);line-height:1.05;margin:0;max-width:14em}
+.photo.hero{min-height:560px}
+.ask,.compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:center}
+.ask{gap:24px;padding:40px 0}.ask h2,.big{font-size:clamp(2rem,5vw,3.4rem);line-height:1.08}
+.ask img{width:100%;max-height:420px;object-fit:cover;border-radius:20px}
+.compare{margin:20px 0;border-radius:20px;overflow:hidden;align-items:stretch}
+.compare>div{background:var(--soft);padding:36px}.compare .yellow{background:#d4af6a;color:#2a0a12;align-content:end;font-size:1.4rem}
+.near{background:#1f3d36;color:#2a0a12;border-radius:20px;padding:24px;text-align:center;margin-top:20px}
+.near mark{background:#d4af6a;color:inherit}
+.dots{display:flex;justify-content:space-around}.dots i{width:70px;height:70px;border-radius:50%;background:url(images/mangoes.jpg) center/cover}
+h1,h2,h3,.logo,.tile,.story,.split div{font-family:"Playfair Display",Georgia,serif;font-weight:700}
+.near{color:#f7f1e8}.near mark{background:none;color:#d4af6a}
+ 
